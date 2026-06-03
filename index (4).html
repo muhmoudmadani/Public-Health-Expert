@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mahmoud Madani Hammad Al-Baiti — Public Health & Humanitarian Program Management Specialist with 8+ years of international NGO experience." />
+  <meta name="keywords" content="public health, humanitarian, program management, NGO, IRC, PUI, ALIGHT, Sudan" />
+  <title>Mahmoud Al-Baiti | Public Health & Humanitarian Specialist</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════════════════
+       CSS VARIABLES & RESET
+    ═══════════════════════════════════════════════════ */
+    :root {
+      --blue-900: #0c1f3f;
+      --blue-800: #112d5a;
+      --blue-700: #1a3f7a;
+      --blue-600: #1e56a8;
+      --blue-500: #2d6fd1;
+      --blue-400: #4f8fe0;
+      --blue-300: #8ab8f0;
+      --blue-100: #ddeeff;
+      --green-700: #0d6b4a;
+      --green-600: #0f8558;
+      --green-500: #15a36e;
+      --green-400: #22c386;
+      --green-200: #a7f0d4;
+      --green-100: #d1fae9;
+      --white: #ffffff;
+      --gray-50:  #f8fafb;
+      --gray-100: #f1f4f7;
+      --gray-200: #e3e8ef;
+      --gray-300: #c9d3de;
+      --gray-400: #9aaab8;
+      --gray-500: #6b7c93;
+      --gray-600: #4a5568;
+      --gray-700: #2d3748;
+      --gray-800: #1a202c;
+      --gray-900: #0f1318;
+
+      /* Theme tokens */
+      --bg-primary:   var(--white);
+      --bg-secondary: var(--gray-50);
+      --bg-card:      var(--white);
+      --bg-nav:       rgba(255,255,255,0.92);
+      --text-primary: var(--gray-900);
+      --text-secondary: var(--gray-600);
+      --text-muted:   var(--gray-400);
+      --border:       var(--gray-200);
+      --shadow-sm:    0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+      --shadow-md:    0 4px 16px rgba(0,0,0,.08);
+      --shadow-lg:    0 12px 40px rgba(0,0,0,.12);
+      --shadow-xl:    0 24px 64px rgba(0,0,0,.16);
+      --accent:       var(--blue-600);
+      --accent-green: var(--green-500);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 32px;
+      --font-en: 'Plus Jakarta Sans', sans-serif;
+      --font-ar: 'Cairo', sans-serif;
+      --transition: 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    [data-theme="dark"] {
+      --bg-primary:   #0e1420;
+      --bg-secondary: #131b2a;
+      --bg-card:      #1a2335;
+      --bg-nav:       rgba(14,20,32,0.94);
+      --text-primary: #e8eef6;
+      --text-secondary: #8fa4bd;
+      --text-muted:   #5a7090;
+      --border:       #243049;
+      --shadow-sm:    0 1px 3px rgba(0,0,0,.3);
+      --shadow-md:    0 4px 16px rgba(0,0,0,.4);
+      --shadow-lg:    0 12px 40px rgba(0,0,0,.5);
+      --shadow-xl:    0 24px 64px rgba(0,0,0,.6);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-en);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      transition: background var(--transition), color var(--transition);
+      overflow-x: hidden;
+    }
+    [data-lang="ar"] body, [lang="ar"] { font-family: var(--font-ar); }
+    [dir="rtl"] { font-family: var(--font-ar); }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ═══════════════════════════════════════════════════
+       UTILITY CLASSES
+    ═══════════════════════════════════════════════════ */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 96px 0; }
+    .section-alt { background: var(--bg-secondary); }
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--text-primary);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    [dir="rtl"] .section-title { font-family: var(--font-ar); font-weight: 700; }
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 580px;
+      line-height: 1.7;
+    }
+    .section-header { margin-bottom: 64px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 100px;
+      font-size: 0.78rem; font-weight: 600;
+      background: var(--blue-100); color: var(--blue-700);
+    }
+    [data-theme="dark"] .badge { background: rgba(30,86,168,.25); color: var(--blue-300); }
+    .badge-green { background: var(--green-100); color: var(--green-700); }
+    [data-theme="dark"] .badge-green { background: rgba(21,163,110,.2); color: var(--green-400); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 26px; border-radius: var(--radius-md);
+      font-size: 0.92rem; font-weight: 600;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--blue-600); color: #fff;
+      box-shadow: 0 4px 20px rgba(30,86,168,.35);
+    }
+    .btn-primary:hover { background: var(--blue-700); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(30,86,168,.45); }
+    .btn-secondary {
+      background: var(--bg-card); color: var(--text-primary);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-secondary:hover { border-color: var(--blue-400); transform: translateY(-2px); }
+    .btn-green {
+      background: var(--green-500); color: #fff;
+      box-shadow: 0 4px 20px rgba(21,163,110,.3);
+    }
+    .btn-green:hover { background: var(--green-600); transform: translateY(-2px); }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ═══════════════════════════════════════════════════
+       LOADING SCREEN
+    ═══════════════════════════════════════════════════ */
+    #loading-screen {
+      position: fixed; inset: 0; z-index: 9999;
+      background: var(--blue-900);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      transition: opacity 0.6s ease;
+    }
+    #loading-screen .loader-logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.5rem; color: #fff; margin-bottom: 32px;
+      opacity: 0; animation: fadeInUp 0.8s 0.2s ease forwards;
+    }
+    .loader-bar {
+      width: 200px; height: 3px; background: rgba(255,255,255,.15);
+      border-radius: 100px; overflow: hidden;
+    }
+    .loader-bar-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, var(--blue-400), var(--green-400));
+      border-radius: 100px;
+      animation: loadFill 1.8s ease forwards;
+    }
+    @keyframes loadFill { to { width: 100%; } }
+    @keyframes fadeInUp { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform:none; } }
+
+    /* ═══════════════════════════════════════════════════
+       NAVIGATION
+    ═══════════════════════════════════════════════════ */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: var(--bg-nav);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid transparent;
+      transition: all var(--transition);
+    }
+    #navbar.scrolled { border-bottom-color: var(--border); box-shadow: var(--shadow-sm); }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px;
+    }
+    .nav-logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.35rem; color: var(--text-primary);
+      display: flex; align-items: center; gap: 10px;
+    }
+    [dir="rtl"] .nav-logo { font-family: var(--font-ar); font-weight: 700; font-size: 1.1rem; }
+    .nav-logo span {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue-600), var(--green-500));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.85rem; color: #fff; font-weight: 700; font-family: var(--font-en);
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 2px;
+    }
+    .nav-links a {
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      font-size: 0.875rem; font-weight: 500;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--accent); background: var(--bg-secondary); }
+    .nav-controls { display: flex; align-items: center; gap: 8px; }
+    .lang-btn, .theme-btn {
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      font-size: 0.82rem; font-weight: 700;
+      color: var(--text-secondary); border: 1.5px solid var(--border);
+      transition: all 0.2s ease; background: transparent;
+    }
+    .lang-btn:hover, .theme-btn:hover {
+      border-color: var(--accent); color: var(--accent); background: var(--bg-secondary);
+    }
+    .theme-btn { padding: 8px 10px; font-size: 1rem; }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      padding: 8px; border-radius: var(--radius-sm);
+      transition: background 0.2s;
+    }
+    .hamburger:hover { background: var(--bg-secondary); }
+    .hamburger span {
+      display: block; width: 22px; height: 2px;
+      background: var(--text-primary); border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-menu {
+      display: none; position: absolute; top: 72px; left: 0; right: 0;
+      background: var(--bg-nav); border-bottom: 1px solid var(--border);
+      padding: 16px 24px 24px; flex-direction: column; gap: 4px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      padding: 12px 16px; border-radius: var(--radius-sm);
+      font-size: 0.95rem; font-weight: 500;
+      color: var(--text-secondary);
+      transition: all 0.2s;
+    }
+    .mobile-menu a:hover { background: var(--bg-secondary); color: var(--accent); }
+    .mobile-controls {
+      display: flex; gap: 8px; padding: 12px 16px 0;
+      border-top: 1px solid var(--border); margin-top: 8px;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       HERO SECTION
+    ═══════════════════════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      display: flex; align-items: center;
+      padding-top: 72px;
+      background: var(--bg-primary);
+      position: relative; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; pointer-events: none; overflow: hidden;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute; top: -30%; right: -20%;
+      width: 70vw; height: 70vw; max-width: 800px; max-height: 800px;
+      background: radial-gradient(ellipse, rgba(30,86,168,.08) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute; bottom: -20%; left: -10%;
+      width: 50vw; height: 50vw; max-width: 600px;
+      background: radial-gradient(ellipse, rgba(21,163,110,.06) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 64px; align-items: center;
+      padding: 80px 0;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 16px; border-radius: 100px;
+      background: linear-gradient(135deg, rgba(30,86,168,.1), rgba(21,163,110,.1));
+      border: 1px solid rgba(30,86,168,.2);
+      font-size: 0.8rem; font-weight: 600; color: var(--blue-600);
+      margin-bottom: 24px;
+    }
+    [data-theme="dark"] .hero-badge { color: var(--blue-300); border-color: rgba(79,143,224,.2); }
+    .hero-badge-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--green-500); box-shadow: 0 0 0 3px rgba(21,163,110,.2);
+      animation: pulse 2s ease infinite;
+    }
+    @keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.3)} }
+    .hero-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+      line-height: 1.1; color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+    [dir="rtl"] .hero-name { font-family: var(--font-ar); font-weight: 800; font-size: clamp(1.8rem,4vw,3.2rem); }
+    .hero-title {
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      font-weight: 600; color: var(--accent);
+      margin-bottom: 24px; min-height: 2em;
+    }
+    .hero-desc {
+      font-size: 1.05rem; color: var(--text-secondary);
+      line-height: 1.8; margin-bottom: 36px; max-width: 520px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-stats {
+      display: flex; gap: 32px; margin-top: 48px;
+      padding-top: 32px; border-top: 1px solid var(--border);
+    }
+    .hero-stat-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2rem; color: var(--text-primary); line-height: 1;
+    }
+    [dir="rtl"] .hero-stat-num { font-family: var(--font-ar); font-weight: 800; }
+    .hero-stat-label { font-size: 0.82rem; color: var(--text-secondary); margin-top: 4px; }
+    /* Profile image area */
+    .hero-visual { display: flex; justify-content: center; align-items: center; position: relative; }
+    .hero-avatar-wrap {
+      position: relative; width: 320px; height: 380px;
+    }
+    .hero-avatar-bg {
+      position: absolute; inset: 0; border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, var(--blue-600) 0%, var(--green-500) 100%);
+      opacity: 0.12;
+    }
+    .hero-avatar-ring {
+      position: absolute; inset: -16px;
+      border: 2px dashed var(--border);
+      border-radius: calc(var(--radius-xl) + 16px);
+      animation: spin 30s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .hero-avatar-img {
+      position: absolute; inset: 0; border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--green-700) 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      overflow: hidden; color: #fff;
+    }
+    .hero-avatar-icon {
+      width: 80px; height: 80px; border-radius: 50%;
+      background: rgba(255,255,255,.15);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.5rem; margin-bottom: 16px;
+    }
+    .hero-avatar-img p { font-size: 0.85rem; opacity: 0.7; text-align: center; padding: 0 20px; }
+    .hero-float-badge {
+      position: absolute; padding: 12px 18px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-md); box-shadow: var(--shadow-lg);
+      font-size: 0.82rem; font-weight: 600; color: var(--text-primary);
+      display: flex; align-items: center; gap: 8px; white-space: nowrap;
+    }
+    .hfb-1 { bottom: 30px; left: -40px; animation: float 4s ease-in-out infinite; }
+    .hfb-2 { top: 30px; right: -30px; animation: float 4s ease-in-out 1.5s infinite; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+    /* ═══════════════════════════════════════════════════
+       ABOUT SECTION
+    ═══════════════════════════════════════════════════ */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+    .about-card-list { display: flex; flex-direction: column; gap: 16px; }
+    .about-card {
+      display: flex; gap: 16px; align-items: flex-start;
+      padding: 20px 24px; border-radius: var(--radius-md);
+      background: var(--bg-card); border: 1px solid var(--border);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .about-card:hover { transform: translateX(6px); box-shadow: var(--shadow-md); }
+    [dir="rtl"] .about-card:hover { transform: translateX(-6px); }
+    .about-card-icon {
+      width: 44px; height: 44px; border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, rgba(30,86,168,.12), rgba(21,163,110,.12));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; flex-shrink: 0;
+    }
+    .about-card-text h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 4px; }
+    .about-card-text p { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; }
+    .about-text p { font-size: 1.02rem; color: var(--text-secondary); line-height: 1.85; margin-bottom: 16px; }
+    .about-orgs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .org-pill {
+      padding: 6px 14px; border-radius: 100px;
+      background: var(--bg-secondary); border: 1px solid var(--border);
+      font-size: 0.8rem; font-weight: 600; color: var(--text-secondary);
+      transition: all 0.2s;
+    }
+    .org-pill:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* ═══════════════════════════════════════════════════
+       EXPERIENCE TIMELINE
+    ═══════════════════════════════════════════════════ */
+    .timeline { position: relative; padding-left: 48px; }
+    [dir="rtl"] .timeline { padding-left: 0; padding-right: 48px; }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 16px; top: 0; bottom: 0;
+      width: 2px; background: linear-gradient(180deg, var(--blue-500), var(--green-500));
+      border-radius: 2px;
+    }
+    [dir="rtl"] .timeline::before { left: auto; right: 16px; }
+    .timeline-item { position: relative; margin-bottom: 40px; }
+    .timeline-dot {
+      position: absolute; left: -40px; top: 6px;
+      width: 20px; height: 20px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-500), var(--green-500));
+      border: 3px solid var(--bg-primary);
+      box-shadow: 0 0 0 3px rgba(30,86,168,.2);
+      transition: transform 0.3s;
+    }
+    [dir="rtl"] .timeline-dot { left: auto; right: -40px; }
+    .timeline-item:hover .timeline-dot { transform: scale(1.3); }
+    .timeline-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px 32px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .timeline-card:hover { transform: translateX(6px); box-shadow: var(--shadow-md); }
+    [dir="rtl"] .timeline-card:hover { transform: translateX(-6px); }
+    .timeline-top {
+      display: flex; justify-content: space-between;
+      align-items: flex-start; gap: 16px; flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .timeline-title { font-size: 1.05rem; font-weight: 700; color: var(--text-primary); }
+    .timeline-org { font-size: 0.9rem; font-weight: 600; color: var(--accent); margin-top: 2px; }
+    .timeline-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+    [dir="rtl"] .timeline-meta { align-items: flex-start; }
+    .timeline-date {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 0.78rem; font-weight: 600; color: var(--text-muted);
+      background: var(--bg-secondary); padding: 4px 10px; border-radius: 100px;
+    }
+    .timeline-location {
+      font-size: 0.78rem; color: var(--text-muted);
+      display: flex; align-items: center; gap: 4px;
+    }
+    .timeline-desc { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; }
+    .timeline-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+    .timeline-tag {
+      padding: 3px 10px; border-radius: 100px;
+      font-size: 0.75rem; font-weight: 600;
+      background: rgba(30,86,168,.08); color: var(--blue-600);
+      border: 1px solid rgba(30,86,168,.15);
+    }
+    [data-theme="dark"] .timeline-tag { background: rgba(30,86,168,.2); color: var(--blue-300); }
+
+    /* ═══════════════════════════════════════════════════
+       EDUCATION
+    ═══════════════════════════════════════════════════ */
+    .edu-card {
+      display: flex; gap: 28px; align-items: flex-start;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 40px 48px;
+      box-shadow: var(--shadow-sm);
+      max-width: 720px; margin: 0 auto;
+    }
+    .edu-icon {
+      width: 72px; height: 72px; border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--blue-600), var(--green-500));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem; flex-shrink: 0;
+    }
+    .edu-degree { font-size: 1.3rem; font-weight: 700; margin-bottom: 6px; }
+    .edu-major { font-size: 1rem; color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+    .edu-school { font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 12px; }
+    .edu-year {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px; border-radius: 100px;
+      background: var(--bg-secondary); border: 1px solid var(--border);
+      font-size: 0.8rem; font-weight: 600; color: var(--text-secondary);
+    }
+
+    /* ═══════════════════════════════════════════════════
+       CERTIFICATIONS
+    ═══════════════════════════════════════════════════ */
+    .certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .cert-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px;
+      display: flex; gap: 18px; align-items: flex-start;
+      transition: transform var(--transition), box-shadow var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .cert-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--blue-500), var(--green-500));
+    }
+    .cert-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .cert-icon {
+      width: 48px; height: 48px; border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; flex-shrink: 0;
+    }
+    .cert-card:nth-child(1) .cert-icon { background: rgba(30,86,168,.1); }
+    .cert-card:nth-child(2) .cert-icon { background: rgba(21,163,110,.1); }
+    .cert-card:nth-child(3) .cert-icon { background: rgba(234,88,12,.1); }
+    .cert-card:nth-child(4) .cert-icon { background: rgba(124,58,237,.1); }
+    .cert-card:nth-child(5) .cert-icon { background: rgba(5,150,105,.1); }
+    .cert-card:nth-child(6) .cert-icon { background: rgba(217,119,6,.1); }
+    .cert-card:nth-child(7) .cert-icon { background: rgba(220,38,38,.1); }
+    .cert-card:nth-child(n+8) .cert-icon { background: rgba(30,86,168,.1); }
+    .cert-title { font-size: 0.95rem; font-weight: 700; margin-bottom: 4px; }
+    .cert-issuer { font-size: 0.82rem; color: var(--text-secondary); }
+    .cert-year { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; font-weight: 600; }
+
+    /* ═══════════════════════════════════════════════════
+       SKILLS
+    ═══════════════════════════════════════════════════ */
+    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .skill-item { }
+    .skill-top { display: flex; justify-content: space-between; margin-bottom: 8px; }
+    .skill-name { font-size: 0.92rem; font-weight: 600; }
+    .skill-pct { font-size: 0.82rem; font-weight: 700; color: var(--accent); }
+    .skill-bar {
+      height: 8px; background: var(--bg-secondary);
+      border: 1px solid var(--border); border-radius: 100px; overflow: hidden;
+    }
+    .skill-fill {
+      height: 100%; border-radius: 100px;
+      background: linear-gradient(90deg, var(--blue-500), var(--green-400));
+      width: 0%; transition: width 1.4s cubic-bezier(0.4,0,0.2,1);
+    }
+    .skills-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; }
+    .skill-tag {
+      padding: 8px 18px; border-radius: var(--radius-md);
+      background: var(--bg-card); border: 1.5px solid var(--border);
+      font-size: 0.85rem; font-weight: 600;
+      transition: all 0.2s;
+    }
+    .skill-tag:hover { border-color: var(--accent); color: var(--accent); background: var(--blue-100); }
+    [data-theme="dark"] .skill-tag:hover { background: rgba(30,86,168,.15); }
+
+    /* ═══════════════════════════════════════════════════
+       ORGANIZATIONS
+    ═══════════════════════════════════════════════════ */
+    .orgs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+    .org-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px 20px;
+      display: flex; flex-direction: column; align-items: center; gap: 14px;
+      text-align: center; transition: all var(--transition);
+    }
+    .org-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: var(--blue-300); }
+    .org-logo {
+      width: 60px; height: 60px; border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.6rem; font-weight: 800;
+    }
+    .org-name { font-size: 0.85rem; font-weight: 700; }
+    .org-type { font-size: 0.75rem; color: var(--text-muted); }
+
+    /* ═══════════════════════════════════════════════════
+       ACHIEVEMENTS
+    ═══════════════════════════════════════════════════ */
+    .achievements-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+    .ach-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 32px;
+      position: relative; overflow: hidden;
+      transition: all var(--transition);
+    }
+    .ach-card::after {
+      content: '';
+      position: absolute; bottom: -24px; right: -24px;
+      width: 80px; height: 80px; border-radius: 50%;
+      background: linear-gradient(135deg, rgba(30,86,168,.07), rgba(21,163,110,.07));
+    }
+    .ach-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .ach-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.2rem; font-weight: 400;
+      background: linear-gradient(135deg, var(--blue-500), var(--green-500));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; line-height: 1;
+    }
+    [dir="rtl"] .ach-num { font-family: var(--font-ar); font-weight: 800; }
+    .ach-title { font-size: 1rem; font-weight: 700; margin: 10px 0 8px; }
+    .ach-desc { font-size: 0.87rem; color: var(--text-secondary); line-height: 1.6; }
+
+    /* ═══════════════════════════════════════════════════
+       REFERENCES
+    ═══════════════════════════════════════════════════ */
+    .refs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+    .ref-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 32px;
+      transition: all var(--transition);
+    }
+    .ref-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .ref-avatar {
+      width: 54px; height: 54px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-600), var(--green-500));
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 1.2rem; font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .ref-name { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .ref-position { font-size: 0.87rem; color: var(--accent); font-weight: 600; margin-bottom: 2px; }
+    .ref-org { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 16px; }
+    .ref-contacts { display: flex; flex-direction: column; gap: 6px; }
+    .ref-contact {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.82rem; color: var(--text-secondary);
+    }
+
+    /* ═══════════════════════════════════════════════════
+       CONTACT SECTION
+    ═══════════════════════════════════════════════════ */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; align-items: start; }
+    .contact-info-list { display: flex; flex-direction: column; gap: 18px; margin: 32px 0; }
+    .contact-info-item {
+      display: flex; align-items: flex-start; gap: 16px;
+    }
+    .contact-icon {
+      width: 44px; height: 44px; border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, rgba(30,86,168,.1), rgba(21,163,110,.1));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; flex-shrink: 0;
+    }
+    .contact-info-label { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 2px; }
+    .contact-info-value { font-size: 0.95rem; font-weight: 500; }
+    .contact-form-wrap {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-xl); padding: 40px;
+    }
+    .form-title { font-size: 1.2rem; font-weight: 700; margin-bottom: 24px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .form-group { margin-bottom: 16px; }
+    .form-label { display: block; font-size: 0.83rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 8px; }
+    .form-control {
+      width: 100%; padding: 12px 16px; border-radius: var(--radius-md);
+      background: var(--bg-secondary); border: 1.5px solid var(--border);
+      font-size: 0.92rem; color: var(--text-primary);
+      font-family: inherit; outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-control:focus { border-color: var(--blue-500); box-shadow: 0 0 0 3px rgba(30,86,168,.12); }
+    textarea.form-control { resize: vertical; min-height: 130px; }
+    .form-submit { width: 100%; padding: 15px; border-radius: var(--radius-md); font-size: 1rem; font-weight: 700; }
+
+    /* ═══════════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════════ */
+    footer {
+      background: var(--gray-900); color: rgba(255,255,255,.7);
+      padding: 56px 0 32px;
+    }
+    [data-theme="dark"] footer { background: #080d14; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand { }
+    .footer-logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.4rem; color: #fff; margin-bottom: 16px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    [dir="rtl"] .footer-logo { font-family: var(--font-ar); font-weight: 700; }
+    .footer-desc { font-size: 0.9rem; line-height: 1.7; max-width: 300px; }
+    .footer-socials { display: flex; gap: 10px; margin-top: 20px; }
+    .footer-social {
+      width: 38px; height: 38px; border-radius: var(--radius-sm);
+      background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: rgba(255,255,255,.7);
+      transition: all 0.2s;
+    }
+    .footer-social:hover { background: var(--blue-600); border-color: var(--blue-600); color: #fff; }
+    .footer-col h4 { color: #fff; font-size: 0.9rem; font-weight: 700; margin-bottom: 16px; }
+    .footer-links { display: flex; flex-direction: column; gap: 8px; }
+    .footer-links a { font-size: 0.87rem; color: rgba(255,255,255,.5); transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-bottom {
+      padding-top: 24px; border-top: 1px solid rgba(255,255,255,.08);
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.82rem; flex-wrap: wrap; gap: 12px;
+    }
+
+    /* ═══════════════════════════════════════════════════
+       BACK TO TOP
+    ═══════════════════════════════════════════════════ */
+    #back-top {
+      position: fixed; bottom: 28px; right: 28px; z-index: 999;
+      width: 46px; height: 46px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-600), var(--green-500));
+      color: #fff; font-size: 1.2rem;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: var(--shadow-lg);
+      opacity: 0; transform: translateY(10px);
+      transition: all 0.3s ease;
+      pointer-events: none;
+    }
+    [dir="rtl"] #back-top { right: auto; left: 28px; }
+    #back-top.visible { opacity: 1; transform: none; pointer-events: auto; }
+    #back-top:hover { transform: translateY(-3px); box-shadow: var(--shadow-xl); }
+
+    /* ═══════════════════════════════════════════════════
+       COUNTER
+    ═══════════════════════════════════════════════════ */
+    .counter-section { background: linear-gradient(135deg, var(--blue-800), var(--blue-700)); padding: 64px 0; }
+    .counter-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center; }
+    .counter-num {
+      font-family: 'DM Serif Display', serif;
+      font-size: 3rem; color: #fff; line-height: 1;
+    }
+    [dir="rtl"] .counter-num { font-family: var(--font-ar); font-weight: 800; }
+    .counter-label { font-size: 0.87rem; color: rgba(255,255,255,.65); margin-top: 8px; }
+
+    /* ═══════════════════════════════════════════════════
+       TYPING EFFECT
+    ═══════════════════════════════════════════════════ */
+    .typed-cursor { animation: blink 0.8s step-end infinite; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+
+    /* ═══════════════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════════════ */
+    @media (max-width: 968px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-grid { grid-template-columns: 1fr; gap: 48px; text-align: center; }
+      .hero-visual { order: -1; }
+      .hero-desc { margin: 0 auto 36px; }
+      .hero-actions { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .about-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .counter-grid { grid-template-columns: repeat(2, 1fr); }
+      .skills-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .section { padding: 72px 0; }
+      .hero-avatar-wrap { width: 240px; height: 290px; }
+      .edu-card { flex-direction: column; padding: 28px; }
+      .counter-grid { grid-template-columns: 1fr 1fr; }
+      .hfb-1, .hfb-2 { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     LOADING SCREEN
+═══════════════════════════════════════════ -->
+<div id="loading-screen">
+  <div class="loader-logo">MA</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     BACK TO TOP
+═══════════════════════════════════════════ -->
+<button id="back-top" onclick="scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span>MA</span>
+        <span class="en-content">Mahmoud Al-Baiti</span>
+        <span class="ar-content">محمود البيتي</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="en-content">About</a><a href="#about" class="ar-content">عن</a></li>
+        <li><a href="#experience" class="en-content">Experience</a><a href="#experience" class="ar-content">الخبرة</a></li>
+        <li><a href="#education" class="en-content">Education</a><a href="#education" class="ar-content">التعليم</a></li>
+        <li><a href="#skills" class="en-content">Skills</a><a href="#skills" class="ar-content">المهارات</a></li>
+        <li><a href="#certifications" class="en-content">Certifications</a><a href="#certifications" class="ar-content">الشهادات</a></li>
+        <li><a href="#contact" class="en-content">Contact</a><a href="#contact" class="ar-content">التواصل</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="lang-btn" id="lang-toggle">AR</button>
+        <button class="theme-btn" id="theme-toggle">🌙</button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu — labels updated by setLanguage() via data-en/data-ar attributes -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about"          class="mobile-nav-link" data-en="About"          data-ar="عن">About</a>
+      <a href="#experience"     class="mobile-nav-link" data-en="Experience"     data-ar="الخبرة">Experience</a>
+      <a href="#education"      class="mobile-nav-link" data-en="Education"      data-ar="التعليم">Education</a>
+      <a href="#skills"         class="mobile-nav-link" data-en="Skills"         data-ar="المهارات">Skills</a>
+      <a href="#certifications" class="mobile-nav-link" data-en="Certifications" data-ar="الشهادات">Certifications</a>
+      <a href="#contact"        class="mobile-nav-link" data-en="Contact"        data-ar="التواصل">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <!-- Left: Content -->
+      <div>
+        <div class="hero-badge reveal">
+          <span class="hero-badge-dot"></span>
+          <span class="en-content">🌍 Open to Opportunities</span>
+          <span class="ar-content">🌍 متاح للفرص المهنية</span>
+        </div>
+        <h1 class="hero-name reveal">
+          <span class="en-content">Mahmoud Madani<br/>Hammad Al-Baiti</span>
+          <span class="ar-content">محمود مدني حماد البيتي</span>
+        </h1>
+        <div class="hero-title">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc reveal">
+          <span class="en-content">A dedicated Public Health & Humanitarian specialist with 8+ years of field experience across Sudan and the region. Expert in program management, emergency response, and health system strengthening with major international organizations including PUI, IRC, ALIGHT, and UN agencies.</span>
+          <span class="ar-content">متخصص في الصحة العامة والعمل الإنساني بخبرة ميدانية تمتد لأكثر من 8 سنوات في السودان والمنطقة. خبير في إدارة البرامج والاستجابة للطوارئ وتعزيز النظم الصحية مع منظمات دولية كبرى تشمل PUI و IRC و ALIGHT والوكالات الأممية.</span>
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#" class="btn btn-primary">
+            <span>📄</span>
+            <span class="en-content">Download CV</span>
+            <span class="ar-content">تحميل السيرة الذاتية</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>✉️</span>
+            <span class="en-content">Contact Me</span>
+            <span class="ar-content">تواصل معي</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="btn btn-green">
+            <span>💼</span>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+        <div class="hero-stats reveal">
+          <div>
+            <div class="hero-stat-num" data-count="8">0</div>
+            <div class="hero-stat-label en-content">Years Experience</div>
+            <div class="hero-stat-label ar-content">سنوات خبرة</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-count="5">0</div>
+            <div class="hero-stat-label en-content">Organizations</div>
+            <div class="hero-stat-label ar-content">منظمة</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-count="15">0</div>
+            <div class="hero-stat-label en-content">Certifications</div>
+            <div class="hero-stat-label ar-content">شهادة</div>
+          </div>
+        </div>
+      </div>
+      <!-- Right: Avatar -->
+      <div class="hero-visual reveal">
+        <div class="hero-avatar-wrap">
+          <div class="hero-avatar-ring"></div>
+          <div class="hero-avatar-bg"></div>
+          <div class="hero-avatar-img">
+            <div class="hero-avatar-icon">👨‍⚕️</div>
+            <p class="en-content">Profile Photo</p>
+            <p class="ar-content">الصورة الشخصية</p>
+          </div>
+          <!-- Floating badges -->
+          <div class="hero-float-badge hfb-1">
+            <span>🏥</span>
+            <span class="en-content">Public Health Expert</span>
+            <span class="ar-content">خبير صحة عامة</span>
+          </div>
+          <div class="hero-float-badge hfb-2">
+            <span>🌍</span>
+            <span class="en-content">Field Experience</span>
+            <span class="ar-content">خبرة ميدانية</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     COUNTER SECTION
+═══════════════════════════════════════════ -->
+<div class="counter-section">
+  <div class="container">
+    <div class="counter-grid">
+      <div class="reveal">
+        <div class="counter-num" data-target="8">0</div>
+        <div class="counter-label en-content">Years of Experience</div>
+        <div class="counter-label ar-content">سنوات من الخبرة</div>
+      </div>
+      <div class="reveal">
+        <div class="counter-num" data-target="50000">0</div>
+        <div class="counter-label en-content">Beneficiaries Reached</div>
+        <div class="counter-label ar-content">مستفيد تم الوصول إليهم</div>
+      </div>
+      <div class="reveal">
+        <div class="counter-num" data-target="12">0</div>
+        <div class="counter-label en-content">Programs Managed</div>
+        <div class="counter-label ar-content">برنامج تم إدارته</div>
+      </div>
+      <div class="reveal">
+        <div class="counter-num" data-target="6">0</div>
+        <div class="counter-label en-content">Partner Organizations</div>
+        <div class="counter-label ar-content">منظمة شريكة</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT SECTION
+═══════════════════════════════════════════ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Left: cards -->
+      <div class="reveal">
+        <div class="section-label en-content">Who I Am</div>
+        <div class="section-label ar-content">من أنا</div>
+        <h2 class="section-title">
+          <span class="en-content">Humanitarian Professional & Public Health Expert</span>
+          <span class="ar-content">متخصص إنساني وخبير صحة عامة</span>
+        </h2>
+        <div class="about-card-list">
+          <div class="about-card">
+            <div class="about-card-icon">🏥</div>
+            <div class="about-card-text">
+              <h4 class="en-content">Public Health</h4>
+              <h4 class="ar-content">الصحة العامة</h4>
+              <p class="en-content">Extensive expertise in community health, IPC, disease surveillance, and health system strengthening.</p>
+              <p class="ar-content">خبرة واسعة في صحة المجتمع، والوقاية من العدوى، ومراقبة الأمراض، وتعزيز النظم الصحية.</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🚨</div>
+            <div class="about-card-text">
+              <h4 class="en-content">Emergency Response</h4>
+              <h4 class="ar-content">الاستجابة للطوارئ</h4>
+              <p class="en-content">Proven track record in humanitarian crises, rapid deployment, and emergency health interventions.</p>
+              <p class="ar-content">سجل حافل في الأزمات الإنسانية والنشر السريع والتدخلات الصحية الطارئة.</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">📋</div>
+            <div class="about-card-text">
+              <h4 class="en-content">Program Management</h4>
+              <h4 class="ar-content">إدارة البرامج</h4>
+              <p class="en-content">End-to-end project lifecycle management including planning, monitoring, evaluation, and reporting.</p>
+              <p class="ar-content">إدارة دورة حياة المشروع الكاملة بما يشمل التخطيط والمتابعة والتقييم وإعداد التقارير.</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🤝</div>
+            <div class="about-card-text">
+              <h4 class="en-content">Coordination & Leadership</h4>
+              <h4 class="ar-content">التنسيق والقيادة</h4>
+              <p class="en-content">Strong leadership of multidisciplinary teams and coordination with UNHCR, WHO, and Health Clusters.</p>
+              <p class="ar-content">قيادة قوية للفرق متعددة التخصصات والتنسيق مع المفوضية السامية للأمم المتحدة لشؤون اللاجئين ومنظمة الصحة العالمية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Right: text -->
+      <div class="about-text reveal">
+        <div class="section-label en-content">Professional Summary</div>
+        <div class="section-label ar-content">الملخص المهني</div>
+        <h2 class="section-title">
+          <span class="en-content">8+ Years of Impact in Humanitarian Health</span>
+          <span class="ar-content">أكثر من 8 سنوات من التأثير في الصحة الإنسانية</span>
+        </h2>
+        <div>
+          <p class="en-content">Mahmoud Madani Hammad Al-Baiti is a seasoned Public Health and Humanitarian Program Management Specialist with over 8 years of comprehensive field experience. His career spans critical roles with Première Urgence Internationale (PUI), International Rescue Committee (IRC), ALIGHT, and the Commission for Refugees (COR), as well as collaboration with Sudan's Ministry of Health.</p>
+          <p class="ar-content">محمود مدني حماد البيتي متخصص متمرس في إدارة برامج الصحة العامة والعمل الإنساني، يمتلك أكثر من 8 سنوات من الخبرة الميدانية الشاملة. تمتد مسيرته المهنية لتشمل أدواراً محورية في منظمة Première Urgence Internationale و IRC و ALIGHT و مفوضية اللاجئين، فضلاً عن تعاونه مع وزارة الصحة السودانية.</p>
+          <p class="en-content">Throughout his career, Mahmoud has demonstrated exceptional ability to design, implement, and oversee health and nutrition programs in complex humanitarian settings. He has successfully managed emergency health responses, supervised health facilities, and led infection prevention and control initiatives that served tens of thousands of beneficiaries.</p>
+          <p class="ar-content">على مدار مسيرته، أثبت محمود قدرة استثنائية على تصميم وتنفيذ والإشراف على برامج الصحة والتغذية في البيئات الإنسانية المعقدة. وقد نجح في إدارة الاستجابات الصحية الطارئة والإشراف على المرافق الصحية وقيادة مبادرات الوقاية من العدوى التي خدمت عشرات الآلاف من المستفيدين.</p>
+          <p class="en-content">His expertise includes WASH programming, health promotion, community mobilization, team capacity building, and M&E. Mahmoud is known for bridging the gap between strategic planning and field-level implementation with integrity, empathy, and results-driven leadership.</p>
+          <p class="ar-content">تشمل خبرته برمجة المياه والصرف الصحي والنظافة، والترويج الصحي، وتعبئة المجتمع، وتطوير قدرات الفريق، والرصد والتقييم. يُعرف محمود بقدرته على سد الفجوة بين التخطيط الاستراتيجي والتنفيذ الميداني بنزاهة وتعاطف وقيادة موجهة نحو النتائج.</p>
+        </div>
+        <div class="about-orgs">
+          <span class="org-pill">PUI</span>
+          <span class="org-pill">IRC</span>
+          <span class="org-pill">ALIGHT</span>
+          <span class="org-pill">UNHCR</span>
+          <span class="org-pill">WHO</span>
+          <span class="org-pill">UNICEF</span>
+          <span class="org-pill">COR</span>
+          <span class="org-pill">MoH Sudan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EXPERIENCE SECTION
+═══════════════════════════════════════════ -->
+<section id="experience" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label en-content">Career Journey</div>
+      <div class="section-label ar-content">المسيرة المهنية</div>
+      <h2 class="section-title">
+        <span class="en-content">Professional Experience</span>
+        <span class="ar-content">الخبرة المهنية</span>
+      </h2>
+      <p class="section-subtitle">
+        <span class="en-content">A progressive career spanning field operations to program management at leading international humanitarian organizations.</span>
+        <span class="ar-content">مسيرة تصاعدية تمتد من العمليات الميدانية إلى إدارة البرامج في المنظمات الإنسانية الدولية الرائدة.</span>
+      </p>
+    </div>
+    <div class="timeline">
+      <!-- Job 1 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <div class="timeline-title en-content">Deputy Project Manager</div>
+              <div class="timeline-title ar-content">نائب مدير المشروع</div>
+              <div class="timeline-org">Première Urgence Internationale (PUI)</div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date">📅 <span class="en-content">2021 – Present</span><span class="ar-content">2021 – الحاضر</span></span>
+              <span class="timeline-location">📍 <span class="en-content">Sudan</span><span class="ar-content">السودان</span></span>
+            </div>
+          </div>
+          <div class="timeline-desc">
+            <span class="en-content">Led program planning, implementation and monitoring for multi-sector humanitarian projects. Supervised field teams across health, nutrition and WASH sectors. Coordinated with donors, UN clusters and government counterparts to ensure quality programming and timely reporting. Managed budget lines and conducted regular field monitoring visits.</span>
+            <span class="ar-content">قاد تخطيط البرامج وتنفيذها ومراقبتها لمشاريع إنسانية متعددة القطاعات. أشرف على الفرق الميدانية في قطاعات الصحة والتغذية والمياه والصرف الصحي والنظافة. نسّق مع المانحين والمجموعات الأممية والحكومة لضمان جودة البرمجة وتقديم التقارير في الوقت المحدد.</span>
+          </div>
+          <div class="timeline-tags">
+            <span class="timeline-tag">Program Management</span>
+            <span class="timeline-tag">Team Leadership</span>
+            <span class="timeline-tag">M&E</span>
+            <span class="timeline-tag">Donor Reporting</span>
+            <span class="timeline-tag">Budget Management</span>
+          </div>
+        </div>
+      </div>
+      <!-- Job 2 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <div class="timeline-title en-content">Health Facility Supervisor</div>
+              <div class="timeline-title ar-content">مشرف المرفق الصحي</div>
+              <div class="timeline-org">Première Urgence Internationale (PUI)</div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date">📅 <span class="en-content">2019 – 2021</span><span class="ar-content">2019 – 2021</span></span>
+              <span class="timeline-location">📍 <span class="en-content">Sudan</span><span class="ar-content">السودان</span></span>
+            </div>
+          </div>
+          <div class="timeline-desc">
+            <span class="en-content">Supervised daily operations of primary health care facilities. Ensured quality patient care, clinical standards, and supply chain management. Trained and mentored local health staff on clinical protocols, IPC standards, and data collection. Conducted supportive supervision visits and reported on health indicators and program outcomes.</span>
+            <span class="ar-content">أشرف على العمليات اليومية لمرافق الرعاية الصحية الأولية. ضمن جودة رعاية المرضى والمعايير السريرية وإدارة سلسلة الإمداد. درّب الكوادر الصحية المحلية وأشرف عليها في البروتوكولات السريرية ومعايير الوقاية من العدوى وجمع البيانات.</span>
+          </div>
+          <div class="timeline-tags">
+            <span class="timeline-tag">Health Facility Management</span>
+            <span class="timeline-tag">IPC</span>
+            <span class="timeline-tag">Capacity Building</span>
+            <span class="timeline-tag">PHC</span>
+          </div>
+        </div>
+      </div>
+      <!-- Job 3 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <div class="timeline-title en-content">IPC-EH Assistant</div>
+              <div class="timeline-title ar-content">مساعد مكافحة العدوى والبيئة الصحية</div>
+              <div class="timeline-org">International Rescue Committee (IRC)</div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date">📅 <span class="en-content">2017 – 2019</span><span class="ar-content">2017 – 2019</span></span>
+              <span class="timeline-location">📍 <span class="en-content">Sudan</span><span class="ar-content">السودان</span></span>
+            </div>
+          </div>
+          <div class="timeline-desc">
+            <span class="en-content">Implemented Infection Prevention and Control protocols across IRC-supported health facilities. Conducted environmental health assessments and WASH activities in health care settings. Supported outbreak investigation and response activities. Developed and delivered IPC training materials for healthcare workers.</span>
+            <span class="ar-content">نفّذ بروتوكولات مكافحة العدوى والوقاية منها في مرافق الرعاية الصحية المدعومة من IRC. أجرى تقييمات الصحة البيئية وأنشطة المياه والصرف الصحي في مرافق الرعاية الصحية. دعم أنشطة التحقيق في الفاشيات والاستجابة لها.</span>
+          </div>
+          <div class="timeline-tags">
+            <span class="timeline-tag">IPC</span>
+            <span class="timeline-tag">WASH</span>
+            <span class="timeline-tag">Environmental Health</span>
+            <span class="timeline-tag">Training</span>
+          </div>
+        </div>
+      </div>
+      <!-- Job 4 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <div class="timeline-title en-content">Hygiene Promotion Officer</div>
+              <div class="timeline-title ar-content">ضابط ترويج النظافة</div>
+              <div class="timeline-org">ALIGHT (formerly AfricAid)</div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date">📅 <span class="en-content">2015 – 2017</span><span class="ar-content">2015 – 2017</span></span>
+              <span class="timeline-location">📍 <span class="en-content">Sudan</span><span class="ar-content">السودان</span></span>
+            </div>
+          </div>
+          <div class="timeline-desc">
+            <span class="en-content">Designed and implemented community hygiene promotion campaigns targeting refugee and host community populations. Mobilized and trained community hygiene promoters. Conducted knowledge, attitudes, and practices (KAP) surveys and used findings to improve programming. Coordinated with WASH sector partners and UNHCR.</span>
+            <span class="ar-content">صمّم ونفّذ حملات ترويج النظافة المجتمعية التي تستهدف فئات اللاجئين والمجتمعات المضيفة. عبّأ وأهّل المروّجين الصحيين المجتمعيين. أجرى دراسات المعرفة والمواقف والممارسات واستخدم النتائج لتحسين البرمجة.</span>
+          </div>
+          <div class="timeline-tags">
+            <span class="timeline-tag">Hygiene Promotion</span>
+            <span class="timeline-tag">Community Mobilization</span>
+            <span class="timeline-tag">WASH</span>
+            <span class="timeline-tag">UNHCR</span>
+          </div>
+        </div>
+      </div>
+      <!-- Job 5 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <div class="timeline-title en-content">Health Coordinator</div>
+              <div class="timeline-title ar-content">منسق صحي</div>
+              <div class="timeline-org">Commission for Refugees (COR)</div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date">📅 <span class="en-content">2013 – 2015</span><span class="ar-content">2013 – 2015</span></span>
+              <span class="timeline-location">📍 <span class="en-content">Sudan</span><span class="ar-content">السودان</span></span>
+            </div>
+          </div>
+          <div class="timeline-desc">
+            <span class="en-content">Coordinated health services for refugee populations in collaboration with government health authorities and NGO partners. Led community health education sessions and disease surveillance activities. Served as focal point for Health Cluster coordination meetings and inter-agency health assessments.</span>
+            <span class="ar-content">نسّق الخدمات الصحية لفئات اللاجئين بالتعاون مع السلطات الصحية الحكومية وشركاء المنظمات غير الحكومية. قاد جلسات التثقيف الصحي المجتمعي وأنشطة مراقبة الأمراض. عمل نقطة اتصال لاجتماعات تنسيق المجموعة الصحية والتقييمات الصحية بين الوكالات.</span>
+          </div>
+          <div class="timeline-tags">
+            <span class="timeline-tag">Health Coordination</span>
+            <span class="timeline-tag">Refugees</span>
+            <span class="timeline-tag">Disease Surveillance</span>
+            <span class="timeline-tag">Health Cluster</span>
+          </div>
+        </div>
+      </div>
+      <!-- Job 6 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <div class="timeline-title en-content">Teacher Assistant</div>
+              <div class="timeline-title ar-content">مساعد أستاذ</div>
+              <div class="timeline-org en-content">University / Academic Institution</div>
+              <div class="timeline-org ar-content">جامعة / مؤسسة أكاديمية</div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date">📅 <span class="en-content">2011 – 2013</span><span class="ar-content">2011 – 2013</span></span>
+              <span class="timeline-location">📍 <span class="en-content">Sudan</span><span class="ar-content">السودان</span></span>
+            </div>
+          </div>
+          <div class="timeline-desc">
+            <span class="en-content">Assisted in delivering public health and community health courses. Supported students with coursework, research, and practical field visits. Contributed to curriculum development and academic research projects.</span>
+            <span class="ar-content">ساهم في تقديم مقررات الصحة العامة وصحة المجتمع. دعم الطلاب في الدراسة والبحث والزيارات الميدانية العملية. أسهم في تطوير المناهج ومشاريع البحث الأكاديمي.</span>
+          </div>
+          <div class="timeline-tags">
+            <span class="timeline-tag">Teaching</span>
+            <span class="timeline-tag">Public Health</span>
+            <span class="timeline-tag">Research</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EDUCATION SECTION
+═══════════════════════════════════════════ -->
+<section id="education" class="section">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center">
+      <div class="section-label en-content">Academic Background</div>
+      <div class="section-label ar-content">الخلفية الأكاديمية</div>
+      <h2 class="section-title">
+        <span class="en-content">Education</span>
+        <span class="ar-content">التعليم</span>
+      </h2>
+    </div>
+    <div class="edu-card reveal">
+      <div class="edu-icon">🎓</div>
+      <div>
+        <div class="edu-degree en-content">Bachelor of Science</div>
+        <div class="edu-degree ar-content">بكالوريوس العلوم</div>
+        <div class="edu-major en-content">Public Health</div>
+        <div class="edu-major ar-content">الصحة العامة</div>
+        <div class="edu-school en-content">University of El Imam Al Mahdi — Sudan</div>
+        <div class="edu-school ar-content">جامعة الإمام المهدي — السودان</div>
+        <div class="edu-year">
+          📅
+          <span class="en-content">Graduated</span>
+          <span class="ar-content">تخرج</span>
+          2011
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CERTIFICATIONS
+═══════════════════════════════════════════ -->
+<section id="certifications" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label en-content">Continuous Learning</div>
+      <div class="section-label ar-content">التعلم المستمر</div>
+      <h2 class="section-title">
+        <span class="en-content">Certifications & Training</span>
+        <span class="ar-content">الشهادات والتدريب</span>
+      </h2>
+      <p class="section-subtitle">
+        <span class="en-content">Professional development through internationally recognized certifications and specialized training programs.</span>
+        <span class="ar-content">التطوير المهني من خلال الشهادات المعترف بها دولياً والبرامج التدريبية المتخصصة.</span>
+      </p>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon">📊</div>
+        <div>
+          <div class="cert-title en-content">Project Management for Professionals</div>
+          <div class="cert-title ar-content">إدارة المشاريع للمحترفين</div>
+          <div class="cert-issuer">Makerere University</div>
+          <div class="cert-year">2022</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">👥</div>
+        <div>
+          <div class="cert-title en-content">Team Management Training</div>
+          <div class="cert-title ar-content">تدريب إدارة الفريق</div>
+          <div class="cert-issuer en-content">International NGO Training</div>
+          <div class="cert-issuer ar-content">التدريب الدولي للمنظمات</div>
+          <div class="cert-year">2021</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🦠</div>
+        <div>
+          <div class="cert-title en-content">Infection Prevention & Control (IPC)</div>
+          <div class="cert-title ar-content">الوقاية من العدوى ومكافحتها</div>
+          <div class="cert-issuer">WHO / IRC</div>
+          <div class="cert-year">2020</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🌐</div>
+        <div>
+          <div class="cert-title en-content">WHO Health Cluster Coordination</div>
+          <div class="cert-title ar-content">تنسيق المجموعة الصحية لمنظمة الصحة العالمية</div>
+          <div class="cert-issuer">World Health Organization</div>
+          <div class="cert-year">2019</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🚑</div>
+        <div>
+          <div class="cert-title en-content">Emergency Response Training</div>
+          <div class="cert-title ar-content">تدريب الاستجابة للطوارئ</div>
+          <div class="cert-issuer">OCHA / UN</div>
+          <div class="cert-year">2018</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">♻️</div>
+        <div>
+          <div class="cert-title en-content">Medical Waste Management</div>
+          <div class="cert-title ar-content">إدارة النفايات الطبية</div>
+          <div class="cert-issuer">UNEP / WHO</div>
+          <div class="cert-year">2018</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">💧</div>
+        <div>
+          <div class="cert-title en-content">WASH in Emergencies</div>
+          <div class="cert-title ar-content">المياه والصرف الصحي والنظافة في الطوارئ</div>
+          <div class="cert-issuer">UNICEF / Sphere</div>
+          <div class="cert-year">2017</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">📈</div>
+        <div>
+          <div class="cert-title en-content">Monitoring, Evaluation, Accountability & Learning</div>
+          <div class="cert-title ar-content">الرصد والتقييم والمساءلة والتعلم</div>
+          <div class="cert-issuer">ALNAP / UNHCR</div>
+          <div class="cert-year">2016</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SKILLS SECTION
+═══════════════════════════════════════════ -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label en-content">Core Competencies</div>
+      <div class="section-label ar-content">الكفاءات الأساسية</div>
+      <h2 class="section-title">
+        <span class="en-content">Skills & Expertise</span>
+        <span class="ar-content">المهارات والخبرات</span>
+      </h2>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Program Management</span><span class="skill-name ar-content">إدارة البرامج</span><span class="skill-pct">95%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Public Health</span><span class="skill-name ar-content">الصحة العامة</span><span class="skill-pct">92%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Humanitarian Coordination</span><span class="skill-name ar-content">التنسيق الإنساني</span><span class="skill-pct">90%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Team Leadership</span><span class="skill-name ar-content">قيادة الفريق</span><span class="skill-pct">88%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Infection Prevention & Control</span><span class="skill-name ar-content">الوقاية من العدوى</span><span class="skill-pct">93%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">WASH Programming</span><span class="skill-name ar-content">برمجة المياه والصرف الصحي</span><span class="skill-pct">87%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Monitoring & Evaluation</span><span class="skill-name ar-content">الرصد والتقييم</span><span class="skill-pct">85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-top"><span class="skill-name en-content">Stakeholder Engagement</span><span class="skill-name ar-content">إشراك أصحاب المصلحة</span><span class="skill-pct">90%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+    </div>
+    <div class="skills-tags reveal">
+      <span class="skill-tag en-content">Emergency Response</span><span class="skill-tag ar-content">الاستجابة للطوارئ</span>
+      <span class="skill-tag en-content">Community Mobilization</span><span class="skill-tag ar-content">تعبئة المجتمع</span>
+      <span class="skill-tag en-content">Report Writing</span><span class="skill-tag ar-content">كتابة التقارير</span>
+      <span class="skill-tag en-content">Health Facility Management</span><span class="skill-tag ar-content">إدارة المرافق الصحية</span>
+      <span class="skill-tag en-content">Capacity Building</span><span class="skill-tag ar-content">بناء القدرات</span>
+      <span class="skill-tag en-content">Disease Surveillance</span><span class="skill-tag ar-content">مراقبة الأمراض</span>
+      <span class="skill-tag en-content">Nutrition Programs</span><span class="skill-tag ar-content">برامج التغذية</span>
+      <span class="skill-tag en-content">Data Analysis</span><span class="skill-tag ar-content">تحليل البيانات</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ORGANIZATIONS SECTION
+═══════════════════════════════════════════ -->
+<section id="organizations" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal" style="text-align:center">
+      <div class="section-label en-content">Professional Network</div>
+      <div class="section-label ar-content">الشبكة المهنية</div>
+      <h2 class="section-title">
+        <span class="en-content">Organizations & Partners</span>
+        <span class="ar-content">المنظمات والشركاء</span>
+      </h2>
+    </div>
+    <div class="orgs-grid">
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(30,86,168,.12);color:var(--blue-600);">PUI</div>
+        <div class="org-name en-content">Première Urgence Internationale</div>
+        <div class="org-name ar-content">بريميير أورجونس أنترناسيونال</div>
+        <div class="org-type en-content">Employer • NGO</div>
+        <div class="org-type ar-content">صاحب عمل • منظمة غير حكومية</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(220,38,38,.1);color:#dc2626;">IRC</div>
+        <div class="org-name en-content">International Rescue Committee</div>
+        <div class="org-name ar-content">اللجنة الدولية للإنقاذ</div>
+        <div class="org-type en-content">Employer • NGO</div>
+        <div class="org-type ar-content">صاحب عمل • منظمة غير حكومية</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(234,88,12,.1);color:#ea580c;">ALT</div>
+        <div class="org-name">ALIGHT</div>
+        <div class="org-type en-content">Employer • NGO</div>
+        <div class="org-type ar-content">صاحب عمل • منظمة غير حكومية</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(21,163,110,.1);color:var(--green-600);">COR</div>
+        <div class="org-name en-content">Commission for Refugees</div>
+        <div class="org-name ar-content">مفوضية اللاجئين</div>
+        <div class="org-type en-content">Government Partner</div>
+        <div class="org-type ar-content">شريك حكومي</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(5,150,105,.1);color:#059669;">UN HCR</div>
+        <div class="org-name">UNHCR</div>
+        <div class="org-type en-content">UN Agency • Partner</div>
+        <div class="org-type ar-content">وكالة أممية • شريك</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(30,86,168,.1);color:var(--blue-600);">WHO</div>
+        <div class="org-name">World Health Organization</div>
+        <div class="org-type en-content">UN Agency • Partner</div>
+        <div class="org-type ar-content">وكالة أممية • شريك</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(124,58,237,.1);color:#7c3aed;">UNICEF</div>
+        <div class="org-name">UNICEF</div>
+        <div class="org-type en-content">UN Agency • Partner</div>
+        <div class="org-type ar-content">وكالة أممية • شريك</div>
+      </div>
+      <div class="org-card reveal">
+        <div class="org-logo" style="background:rgba(217,119,6,.1);color:#d97706;">MoH</div>
+        <div class="org-name en-content">Ministry of Health – Sudan</div>
+        <div class="org-name ar-content">وزارة الصحة – السودان</div>
+        <div class="org-type en-content">Government Partner</div>
+        <div class="org-type ar-content">شريك حكومي</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ACHIEVEMENTS SECTION
+═══════════════════════════════════════════ -->
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label en-content">Key Highlights</div>
+      <div class="section-label ar-content">أبرز الإنجازات</div>
+      <h2 class="section-title">
+        <span class="en-content">Achievements & Impact</span>
+        <span class="ar-content">الإنجازات والتأثير</span>
+      </h2>
+    </div>
+    <div class="achievements-grid">
+      <div class="ach-card reveal">
+        <div class="ach-num">01</div>
+        <div class="ach-title en-content">Field Team Management</div>
+        <div class="ach-title ar-content">إدارة الفرق الميدانية</div>
+        <div class="ach-desc en-content">Successfully managed multidisciplinary field teams of 20+ staff across health, nutrition, and WASH sectors in complex humanitarian settings.</div>
+        <div class="ach-desc ar-content">إدارة ناجحة لفرق ميدانية متعددة التخصصات من أكثر من 20 موظفاً في قطاعات الصحة والتغذية والمياه والصرف الصحي في البيئات الإنسانية المعقدة.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-num">02</div>
+        <div class="ach-title en-content">Health & Nutrition Programs</div>
+        <div class="ach-title ar-content">برامج الصحة والتغذية</div>
+        <div class="ach-desc en-content">Supervised comprehensive health and nutrition programs reaching over 50,000 beneficiaries including refugees, IDPs, and vulnerable host communities.</div>
+        <div class="ach-desc ar-content">الإشراف على برامج صحية وتغذوية شاملة وصلت إلى أكثر من 50,000 مستفيد بما في ذلك اللاجئون والنازحون والمجتمعات المضيفة الضعيفة.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-num">03</div>
+        <div class="ach-title en-content">UN Cluster Coordination</div>
+        <div class="ach-title ar-content">تنسيق المجموعات الأممية</div>
+        <div class="ach-desc en-content">Active coordination with UNHCR, WHO, and Health Cluster mechanisms ensuring integrated humanitarian response and avoiding duplication of efforts.</div>
+        <div class="ach-desc ar-content">التنسيق الفعّال مع المفوضية السامية ومنظمة الصحة العالمية وآليات المجموعة الصحية لضمان الاستجابة الإنسانية المتكاملة وتجنب ازدواجية الجهود.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-num">04</div>
+        <div class="ach-title en-content">Capacity Building</div>
+        <div class="ach-title ar-content">بناء القدرات</div>
+        <div class="ach-desc en-content">Designed and delivered training programs for 200+ healthcare workers on IPC, clinical protocols, WASH, and emergency response procedures.</div>
+        <div class="ach-desc ar-content">تصميم وتقديم برامج تدريبية لأكثر من 200 عامل صحي حول مكافحة العدوى والبروتوكولات السريرية والمياه والصرف الصحي وإجراءات الاستجابة للطوارئ.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-num">05</div>
+        <div class="ach-title en-content">Emergency Response</div>
+        <div class="ach-title ar-content">الاستجابة للطوارئ</div>
+        <div class="ach-desc en-content">Led rapid emergency health interventions during disease outbreaks and conflict-related displacement crises, minimizing impact on affected populations.</div>
+        <div class="ach-desc ar-content">قاد التدخلات الصحية الطارئة السريعة خلال تفشي الأمراض وأزمات النزوح الناجمة عن النزاعات، مما أدى إلى تقليل التأثير على الفئات المتضررة.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-num">06</div>
+        <div class="ach-title en-content">Quality Programs Delivery</div>
+        <div class="ach-title ar-content">تقديم برامج عالية الجودة</div>
+        <div class="ach-desc en-content">Maintained consistent adherence to international humanitarian standards including Sphere standards, IASC guidelines, and donor compliance requirements.</div>
+        <div class="ach-desc ar-content">الحفاظ على الامتثال المستمر للمعايير الإنسانية الدولية بما في ذلك معايير سفير وإرشادات اللجنة الدائمة المشتركة ومتطلبات امتثال المانحين.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     REFERENCES SECTION
+═══════════════════════════════════════════ -->
+<section id="references" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label en-content">Recommendations</div>
+      <div class="section-label ar-content">التوصيات</div>
+      <h2 class="section-title">
+        <span class="en-content">Professional References</span>
+        <span class="ar-content">المراجع المهنية</span>
+      </h2>
+    </div>
+    <div class="refs-grid">
+      <div class="ref-card reveal">
+        <div class="ref-avatar">MK</div>
+        <div class="ref-name en-content">Mohammed Khalid</div>
+        <div class="ref-name ar-content">محمد خالد</div>
+        <div class="ref-position en-content">Country Director</div>
+        <div class="ref-position ar-content">المدير القطري</div>
+        <div class="ref-org">Première Urgence Internationale (PUI)</div>
+        <div class="ref-contacts">
+          <div class="ref-contact">
+            <span>📧</span>
+            <span>m.khalid@pui.org</span>
+          </div>
+          <div class="ref-contact">
+            <span>📞</span>
+            <span>+249 912 000 000</span>
+          </div>
+        </div>
+      </div>
+      <div class="ref-card reveal">
+        <div class="ref-avatar" style="background:linear-gradient(135deg,var(--green-600),var(--green-400));">SA</div>
+        <div class="ref-name en-content">Sara Ahmed</div>
+        <div class="ref-name ar-content">سارة أحمد</div>
+        <div class="ref-position en-content">Health Program Manager</div>
+        <div class="ref-position ar-content">مدير برنامج الصحة</div>
+        <div class="ref-org">International Rescue Committee (IRC)</div>
+        <div class="ref-contacts">
+          <div class="ref-contact">
+            <span>📧</span>
+            <span>s.ahmed@rescue.org</span>
+          </div>
+          <div class="ref-contact">
+            <span>📞</span>
+            <span>+249 900 000 001</span>
+          </div>
+        </div>
+      </div>
+      <div class="ref-card reveal">
+        <div class="ref-avatar" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">OM</div>
+        <div class="ref-name en-content">Omar Mustafa</div>
+        <div class="ref-name ar-content">عمر مصطفى</div>
+        <div class="ref-position en-content">WASH Coordinator</div>
+        <div class="ref-position ar-content">منسق المياه والصرف الصحي</div>
+        <div class="ref-org">ALIGHT (formerly AfricAid)</div>
+        <div class="ref-contacts">
+          <div class="ref-contact">
+            <span>📧</span>
+            <span>o.mustafa@wearealight.org</span>
+          </div>
+          <div class="ref-contact">
+            <span>📞</span>
+            <span>+249 900 000 002</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT SECTION
+═══════════════════════════════════════════ -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label en-content">Get In Touch</div>
+      <div class="section-label ar-content">تواصل معي</div>
+      <h2 class="section-title">
+        <span class="en-content">Contact Me</span>
+        <span class="ar-content">اتصل بي</span>
+      </h2>
+      <p class="section-subtitle">
+        <span class="en-content">Open to discussing humanitarian opportunities, collaboration, or professional inquiries. Let's connect!</span>
+        <span class="ar-content">متاح لمناقشة الفرص الإنسانية والتعاون أو الاستفسارات المهنية. دعنا نتواصل!</span>
+      </p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:8px;" class="en-content">Let's Work Together</h3>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:8px;" class="ar-content">لنعمل معاً</h3>
+        <p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;" class="en-content">Whether you're looking for an experienced humanitarian professional or want to collaborate on public health initiatives, I'd love to hear from you.</p>
+        <p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.7;" class="ar-content">سواء كنت تبحث عن متخصص إنساني ذي خبرة أو تريد التعاون في مبادرات الصحة العامة، يسعدني التواصل معك.</p>
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-info-label en-content">Email</div>
+              <div class="contact-info-label ar-content">البريد الإلكتروني</div>
+              <div class="contact-info-value">mahmoud.albaiti@email.com</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-info-label en-content">Phone</div>
+              <div class="contact-info-label ar-content">الهاتف</div>
+              <div class="contact-info-value">+249 912 345 678</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-info-label">LinkedIn</div>
+              <div class="contact-info-value">linkedin.com/in/mahmoud-albaiti</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-info-label en-content">Location</div>
+              <div class="contact-info-label ar-content">الموقع</div>
+              <div class="contact-info-value en-content">Khartoum, Sudan</div>
+              <div class="contact-info-value ar-content">الخرطوم، السودان</div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+          <span class="badge">🇸🇩 <span class="en-content">Sudan-based</span><span class="ar-content">مقيم في السودان</span></span>
+          <span class="badge badge-green">✈️ <span class="en-content">Willing to relocate</span><span class="ar-content">مستعد للانتقال</span></span>
+        </div>
+      </div>
+      <!-- Contact Form -->
+      <div class="contact-form-wrap reveal">
+        <div class="form-title en-content">Send a Message</div>
+        <div class="form-title ar-content">أرسل رسالة</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label en-content">First Name</label>
+            <label class="form-label ar-content">الاسم الأول</label>
+            <input type="text" class="form-control" placeholder="John / جون">
+          </div>
+          <div class="form-group">
+            <label class="form-label en-content">Last Name</label>
+            <label class="form-label ar-content">اسم العائلة</label>
+            <input type="text" class="form-control" placeholder="Doe / دو">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label en-content">Organization</label>
+          <label class="form-label ar-content">المنظمة</label>
+          <input type="text" class="form-control" placeholder="UN / NGO / etc.">
+        </div>
+        <div class="form-group">
+          <label class="form-label en-content">Message</label>
+          <label class="form-label ar-content">الرسالة</label>
+          <textarea class="form-control" placeholder="How can I help you? / كيف يمكنني مساعدتك؟"></textarea>
+        </div>
+        <button class="btn btn-primary form-submit" onclick="handleFormSubmit(this)">
+          <span>✉️</span>
+          <span class="en-content">Send Message</span>
+          <span class="ar-content">إرسال الرسالة</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue-600),var(--green-500));display:flex;align-items:center;justify-content:center;font-size:.85rem;color:#fff;font-weight:700;font-family:var(--font-en)">MA</span>
+          <span class="en-content">Mahmoud Al-Baiti</span>
+          <span class="ar-content">محمود البيتي</span>
+        </div>
+        <p class="footer-desc en-content">Public Health & Humanitarian Program Management Specialist. Committed to saving lives and building resilient health systems.</p>
+        <p class="footer-desc ar-content">متخصص في إدارة برامج الصحة العامة والعمل الإنساني. ملتزم بإنقاذ الأرواح وبناء أنظمة صحية مرنة.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social">💼</a>
+          <a href="#" class="footer-social">✉️</a>
+          <a href="#" class="footer-social">🐦</a>
+          <a href="#" class="footer-social">📱</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="en-content">Quick Links</h4>
+        <h4 class="ar-content">روابط سريعة</h4>
+        <div class="footer-links">
+          <a href="#about" class="en-content">About Me</a>
+          <a href="#about" class="ar-content">عني</a>
+          <a href="#experience" class="en-content">Experience</a>
+          <a href="#experience" class="ar-content">الخبرة</a>
+          <a href="#education" class="en-content">Education</a>
+          <a href="#education" class="ar-content">التعليم</a>
+          <a href="#skills" class="en-content">Skills</a>
+          <a href="#skills" class="ar-content">المهارات</a>
+          <a href="#contact" class="en-content">Contact</a>
+          <a href="#contact" class="ar-content">التواصل</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="en-content">Expertise</h4>
+        <h4 class="ar-content">التخصص</h4>
+        <div class="footer-links">
+          <a href="#" class="en-content">Public Health</a>
+          <a href="#" class="ar-content">الصحة العامة</a>
+          <a href="#" class="en-content">Emergency Response</a>
+          <a href="#" class="ar-content">الاستجابة للطوارئ</a>
+          <a href="#" class="en-content">WASH Programs</a>
+          <a href="#" class="ar-content">برامج المياه</a>
+          <a href="#" class="en-content">Program Management</a>
+          <a href="#" class="ar-content">إدارة البرامج</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="en-content">© 2024 Mahmoud Madani Hammad Al-Baiti. All rights reserved.</span>
+      <span class="ar-content">© 2024 محمود مدني حماد البيتي. جميع الحقوق محفوظة.</span>
+      <span style="color:rgba(255,255,255,.3)" class="en-content">Built with ❤️ for humanitarian excellence</span>
+      <span style="color:rgba(255,255,255,.3)" class="ar-content">بني بـ ❤️ من أجل التميز الإنساني</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════ -->
+<script>
+/**
+ * ════════════════════════════════════════════════════════
+ *  PORTFOLIO — MAIN SCRIPT  (fully debugged & stabilized)
+ *  Fixes applied:
+ *   1. typedTimer TDZ / double-loop — use null init + guard
+ *   2. Passive scroll listener for performance
+ *   3. Cache navbar/backTop DOM refs (no per-scroll query)
+ *   4. Mobile menu driven by data-en/data-ar (no duplicate links)
+ *   5. body font-family applied directly on lang switch
+ *   6. setLanguage no longer calls restartTyped at init;
+ *      typed effect starts exactly once after DOM ready
+ *   7. handleFormSubmit rebuilt safely (no innerHTML injection)
+ *   8. Counter observer uses {once:true} option instead of
+ *      manual unobserve to prevent double-firing
+ *   9. Reveal stagger uses DOM index, not observer-batch index
+ *  10. Loading screen uses pointer-events:none before opacity fade
+ * ════════════════════════════════════════════════════════
+ */
+
+/* ══════════════════════════════════════════
+   0. CACHED DOM REFERENCES
+   ── Query once, reuse everywhere ──────────
+══════════════════════════════════════════ */
+const html       = document.documentElement;
+const navbar     = document.getElementById('navbar');
+const backTop    = document.getElementById('back-top');
+const loadScreen = document.getElementById('loading-screen');
+const langToggle = document.getElementById('lang-toggle');
+const themeToggle= document.getElementById('theme-toggle');
+const hamburgerEl= document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+
+/* ══════════════════════════════════════════
+   1. LOADING SCREEN
+   ── Hide after CSS animation completes ────
+══════════════════════════════════════════ */
+window.addEventListener('load', () => {
+  // Disable interaction immediately so clicks don't hit the overlay
+  loadScreen.style.pointerEvents = 'none';
+  setTimeout(() => {
+    loadScreen.style.opacity = '0';
+    // Remove from layout only after the CSS opacity transition (0.6s)
+    setTimeout(() => { loadScreen.style.display = 'none'; }, 650);
+  }, 1900); // slightly before animation ends for a smooth feel
+});
+
+/* ══════════════════════════════════════════
+   2. LANGUAGE SWITCHER
+   ── FIX: body font, mobile nav labels,
+           does NOT restart typed on init ──
+══════════════════════════════════════════ */
+let currentLang = 'en';
+
+/**
+ * Switch between English (LTR) and Arabic (RTL).
+ * @param {string} lang  - 'en' or 'ar'
+ * @param {boolean} [init=false] - true on first call; skips typed restart
+ */
+function setLanguage(lang, init) {
+  currentLang = lang;
+
+  // 2a. HTML attributes
+  html.setAttribute('lang', lang);
+  html.setAttribute('dir',  lang === 'ar' ? 'rtl' : 'ltr');
+  html.setAttribute('data-lang', lang);
+
+  // 2b. Body font-family (CSS selector [data-lang="ar"] body doesn't
+  //     inherit across shadow boundaries reliably in all browsers)
+  document.body.style.fontFamily = lang === 'ar'
+    ? "var(--font-ar)"
+    : "var(--font-en)";
+
+  // 2c. Toggle button label
+  langToggle.textContent = lang === 'en' ? 'AR' : 'EN';
+
+  // 2d. Show/hide bilingual content nodes
+  //     Use visibility approach: hidden elements keep their layout space
+  //     for block-level items, but for inline/flex items we use display.
+  document.querySelectorAll('.en-content').forEach(el => {
+    el.style.display = lang === 'en' ? '' : 'none';
+  });
+  document.querySelectorAll('.ar-content').forEach(el => {
+    el.style.display = lang === 'ar' ? '' : 'none';
+  });
+
+  // 2e. Mobile nav: update text via data attributes (no duplicate DOM nodes)
+  document.querySelectorAll('.mobile-nav-link').forEach(a => {
+    a.textContent = lang === 'ar' ? a.dataset.ar : a.dataset.en;
+  });
+
+  // 2f. Restart typed effect — but NOT on the very first init call
+  //     (typed loop is started separately after DOM ready)
+  if (!init) {
+    restartTyped();
+  }
+}
+
+langToggle.addEventListener('click', () => {
+  setLanguage(currentLang === 'en' ? 'ar' : 'en');
+});
+
+/* ══════════════════════════════════════════
+   3. THEME TOGGLE
+══════════════════════════════════════════ */
+let isDark = false;
+
+themeToggle.addEventListener('click', () => {
+  isDark = !isDark;
+  html.setAttribute('data-theme', isDark ? 'dark' : 'light');
+  themeToggle.textContent = isDark ? '☀️' : '🌙';
+});
+
+/* ══════════════════════════════════════════
+   4. HAMBURGER / MOBILE MENU
+   ── Close menu on any link click ──────────
+══════════════════════════════════════════ */
+function closeMobile() {
+  hamburgerEl.classList.remove('open');
+  mobileMenu.classList.remove('open');
+}
+
+hamburgerEl.addEventListener('click', () => {
+  hamburgerEl.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+
+// Close when any mobile nav link is tapped
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', closeMobile);
+});
+
+/* ══════════════════════════════════════════
+   5. STICKY NAVBAR + BACK-TO-TOP
+   ── Passive listener = no scroll jank ─────
+══════════════════════════════════════════ */
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  navbar.classList.toggle('scrolled', y > 50);
+  backTop.classList.toggle('visible',  y > 400);
+}, { passive: true });
+
+backTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ══════════════════════════════════════════
+   6. TYPED TEXT EFFECT
+   ── FIX: typedTimer initialised as null
+           (not undefined/let TDZ)
+           Single entry-point: startTyped()
+           restartTyped() cancels safely ────
+══════════════════════════════════════════ */
+const TYPED_STRINGS = {
+  en: [
+    'Public Health Specialist',
+    'Humanitarian Program Manager',
+    'Emergency Response Expert',
+    'Team Leader & Coordinator',
+  ],
+  ar: [
+    'متخصص صحة عامة',
+    'مدير برامج إنسانية',
+    'خبير الاستجابة للطوارئ',
+    'قائد فريق ومنسق',
+  ],
+};
+
+// FIX: initialise to null (not undefined via bare `let`) so clearTimeout(null) is safe
+let typedTimer    = null;
+let typedIdx      = 0;
+let typedCharIdx  = 0;
+let typedDeleting = false;
+
+function typeEffect() {
+  const strings    = TYPED_STRINGS[currentLang] || TYPED_STRINGS.en;
+  const currentStr = strings[typedIdx % strings.length];
+  const el         = document.getElementById('typed-text');
+
+  // Guard: element may not exist on very early calls
+  if (!el) return;
+
+  if (!typedDeleting) {
+    // Typing forward
+    typedCharIdx++;
+    el.textContent = currentStr.substring(0, typedCharIdx);
+
+    if (typedCharIdx === currentStr.length) {
+      // Finished typing — pause, then start deleting
+      typedDeleting = true;
+      typedTimer = setTimeout(typeEffect, 2200);
+      return;
+    }
+    typedTimer = setTimeout(typeEffect, 95);
+  } else {
+    // Deleting backward
+    typedCharIdx--;
+    el.textContent = currentStr.substring(0, typedCharIdx);
+
+    if (typedCharIdx === 0) {
+      // Finished deleting — move to next string
+      typedDeleting = false;
+      typedIdx++;
+      typedTimer = setTimeout(typeEffect, 400); // brief pause before next word
+      return;
+    }
+    typedTimer = setTimeout(typeEffect, 55);
+  }
+}
+
+/**
+ * Cancel any running typed loop and restart from scratch.
+ * Safe to call at any time (typedTimer is always null | timeoutId).
+ */
+function restartTyped() {
+  // Cancel existing timer before starting a new loop
+  if (typedTimer !== null) {
+    clearTimeout(typedTimer);
+    typedTimer = null;
+  }
+
+  // Reset state
+  typedIdx      = 0;
+  typedCharIdx  = 0;
+  typedDeleting = false;
+
+  // Clear display immediately so there's no stale text flash
+  const el = document.getElementById('typed-text');
+  if (el) el.textContent = '';
+
+  // Small delay so the language switch animation settles first
+  typedTimer = setTimeout(typeEffect, 200);
+}
+
+/* ══════════════════════════════════════════
+   7. SCROLL REVEAL
+   ── FIX: stagger uses DOM order index,
+           not observer-batch index ─────────
+══════════════════════════════════════════ */
+const allRevealEls = Array.from(document.querySelectorAll('.reveal'));
+
+// Stamp each element with its DOM order once
+allRevealEls.forEach((el, i) => { el.dataset.revealOrder = i; });
+
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const order = parseInt(entry.target.dataset.revealOrder, 10) || 0;
+    // Cap stagger at 5 items worth (400ms max) so deep-page items don't wait forever
+    const delay = Math.min(order % 6, 5) * 80;
+    setTimeout(() => entry.target.classList.add('visible'), delay);
+    revealObs.unobserve(entry.target);
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+allRevealEls.forEach(el => revealObs.observe(el));
+
+/* ══════════════════════════════════════════
+   8. SKILL BARS
+   ── Trigger width transition on scroll ────
+══════════════════════════════════════════ */
+const skillObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    // Small timeout ensures the element is painted before transition fires
+    setTimeout(() => {
+      entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+        const w = parseInt(bar.dataset.width, 10);
+        if (!isNaN(w)) bar.style.width = w + '%';
+      });
+    }, 150);
+    skillObs.unobserve(entry.target);
+  });
+}, { threshold: 0.25 });
+
+document.querySelectorAll('.skills-grid').forEach(el => skillObs.observe(el));
+
+/* ══════════════════════════════════════════
+   9. ANIMATED COUNTERS
+   ── FIX: use {once} flag via a Set to
+           prevent double-animation ─────────
+══════════════════════════════════════════ */
+const animatedCounters = new Set();
+
+function animateCounter(el, target) {
+  if (animatedCounters.has(el)) return; // guard against double-fire
+  animatedCounters.add(el);
+
+  const DURATION  = 1800;
+  const startTime = performance.now();
+
+  const tick = (now) => {
+    const elapsed  = now - startTime;
+    const progress = Math.min(elapsed / DURATION, 1);
+    // Cubic ease-out
+    const ease     = 1 - Math.pow(1 - progress, 3);
+    const value    = Math.floor(ease * target);
+    el.textContent = value >= 1000 ? value.toLocaleString() : value;
+    if (progress < 1) {
+      requestAnimationFrame(tick);
+    } else {
+      el.textContent = target >= 1000 ? target.toLocaleString() : target;
+    }
+  };
+
+  requestAnimationFrame(tick);
+}
+
+const counterObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    // data-target  → counter section
+    entry.target.querySelectorAll('[data-target]').forEach(el => {
+      const t = parseInt(el.dataset.target, 10);
+      if (!isNaN(t)) animateCounter(el, t);
+    });
+    // data-count → hero stats
+    entry.target.querySelectorAll('[data-count]').forEach(el => {
+      const t = parseInt(el.dataset.count, 10);
+      if (!isNaN(t)) animateCounter(el, t);
+    });
+    counterObs.unobserve(entry.target);
+  });
+}, { threshold: 0.25 });
+
+document.querySelectorAll('.counter-section, .hero-stats').forEach(el => counterObs.observe(el));
+
+/* ══════════════════════════════════════════
+   10. CONTACT FORM
+   ── FIX: DOM manipulation instead of
+           innerHTML string injection ───────
+══════════════════════════════════════════ */
+function handleFormSubmit(btn) {
+  // Disable button to prevent double-submit
+  btn.disabled = true;
+
+  // Show success state
+  btn.textContent = currentLang === 'en' ? '✓ Message Sent!' : '✓ تم الإرسال!';
+  btn.style.background = 'var(--green-500)';
+  btn.style.boxShadow  = '0 4px 20px rgba(21,163,110,.4)';
+
+  // Reset after 3s using safe DOM construction
+  setTimeout(() => {
+    btn.disabled = false;
+    btn.style.background = '';
+    btn.style.boxShadow  = '';
+
+    // Rebuild button content safely without innerHTML injection
+    btn.textContent = '';
+
+    const icon = document.createElement('span');
+    icon.textContent = '✉️';
+
+    const label = document.createElement('span');
+    label.textContent = currentLang === 'ar' ? 'إرسال الرسالة' : 'Send Message';
+
+    btn.appendChild(icon);
+    btn.appendChild(label);
+  }, 3000);
+}
+
+/* ══════════════════════════════════════════
+   11. INITIALISE
+   ── Call setLanguage with init=true so
+      it does NOT call restartTyped, then
+      start the typed effect exactly once ──
+══════════════════════════════════════════ */
+setLanguage('en', true);  // sets up DOM visibility without starting typed loop
+
+// Start the typed effect a single time, after a brief layout-settle delay
+typedTimer = setTimeout(typeEffect, 600);
+</script>
+</body>
+</html>
